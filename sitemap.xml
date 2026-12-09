@@ -1,0 +1,53 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <!-- HOME PAGE -->
+    <url>
+        <loc>https://emis-coaching.netlify.app/</loc>
+        <lastmod>2026-12-06</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+    </url>
+
+    <!-- ABOUT PAGE -->
+    <url>
+        <loc>https://emis-coaching.netlify.app/pages/about/</loc>
+        <lastmod>2026-12-06</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- CLASSES PAGE -->
+    <url>
+        <loc>https://emis-coaching.netlify.app/pages/classes/</loc>
+        <lastmod>2026-12-06</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- TEACHERS PAGE -->
+    <url>
+        <loc>https://emis-coaching.netlify.app/pages/teachers/</loc>
+        <lastmod>2026-12-06</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- ADMISSIONS PAGE -->
+    <url>
+        <loc>https://emis-coaching.netlify.app/pages/admissions/</loc>
+        <lastmod>2026-12-06</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <!-- CONTACT PAGE -->
+    <url>
+        <loc>https://emis-coaching.netlify.app/pages/contact/</loc>
+        <lastmod>2026-12-06</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+</urlset>

@@ -1,0 +1,313 @@
+
+
+<!-- FACILITIES OVERVIEW -->
+<section class="facilities-overview" id="facilitiesOverview">
+
+    <div class="facilities-overview-container">
+
+        <!-- SECTION HEADER -->
+        <div class="facilities-overview-header">
+
+            <span class="facilities-overview-label">
+                <i class="fa-solid fa-star"></i>
+                Learning Experience
+            </span>
+
+            <h2 class="facilities-overview-title">
+                Supporting Every <span>Student</span>
+            </h2>
+
+            <p class="facilities-overview-description">
+                At EMIS Coaching Center, we focus on
+                structured learning, regular practice, and individual
+                academic support to help students learn with confidence.
+            </p>
+
+        </div>
+
+        <!-- FACILITIES GRID -->
+        <div class="facilities-overview-grid">
+
+            <!-- TRIAL CLASSES -->
+            <div class="facilities-overview-card">
+
+                <div class="facilities-overview-icon">
+                    <i class="fa-solid fa-calendar-check"></i>
+                </div>
+
+                <h3>12 Days Trial Classes</h3>
+
+                <p>
+                    Experience our teaching approach and learning
+                    environment through 12 days of trial classes.
+                </p>
+
+            </div>
+
+            <!-- WEEKLY TESTS -->
+            <div class="facilities-overview-card">
+
+                <div class="facilities-overview-icon">
+                    <i class="fa-solid fa-file-circle-check"></i>
+                </div>
+
+                <h3>Weekly Tests</h3>
+
+                <p>
+                    Regular weekly assessments help students
+                    practice concepts and monitor their progress.
+                </p>
+
+            </div>
+
+            <!-- MONTHLY TESTS -->
+            <div class="facilities-overview-card">
+
+                <div class="facilities-overview-icon">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+
+                <h3>Monthly Tests</h3>
+
+                <p>
+                    Monthly evaluations support revision,
+                    performance review, and academic improvement.
+                </p>
+
+            </div>
+
+            <!-- DOUBT SESSIONS -->
+            <div class="facilities-overview-card">
+
+                <div class="facilities-overview-icon">
+                    <i class="fa-solid fa-comments"></i>
+                </div>
+
+                <h3>Doubt Sessions</h3>
+
+                <p>
+                    Dedicated doubt-solving sessions help students
+                    understand difficult topics more clearly.
+                </p>
+
+            </div>
+
+            <!-- BOARD PREPARATION -->
+            <div class="facilities-overview-card">
+
+                <div class="facilities-overview-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+
+                <h3>Board Exam Preparation</h3>
+
+                <p>
+                    Focused academic guidance, practice,
+                    and revision for CBSE and BSEB examinations.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- FOOTER -->
+        <div class="facilities-overview-footer">
+
+            <p>
+                <i class="fa-solid fa-lightbulb"></i>
+                Learn Better. Practice Regularly. Grow Confidently.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+<style>
+
+/* =====================================
+   T.E.M.I FACILITIES OVERVIEW
+===================================== */
+
+.facilities-overview {
+    padding: 70px 10%;
+    background: #ffffff;
+}
+
+.facilities-overview-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* HEADER */
+
+.facilities-overview-header {
+    max-width: 750px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.facilities-overview-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.facilities-overview-title {
+    font-size: clamp(30px, 4vw, 46px);
+    font-weight: 800;
+    line-height: 1.2;
+    color: #0f172a;
+    margin: 0 0 18px;
+}
+
+.facilities-overview-title span {
+    color: #2563eb;
+}
+
+.facilities-overview-description {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #64748b;
+    margin: 0;
+}
+
+/* GRID */
+
+.facilities-overview-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* CARD */
+
+.facilities-overview-card {
+    padding: 28px 24px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    transition: 0.25s ease;
+}
+
+.facilities-overview-card:hover {
+    transform: translateY(-4px);
+    border-color: #bfdbfe;
+    background: #ffffff;
+    box-shadow: 0 12px 30px #0f172a08;
+}
+
+/* ICON */
+
+.facilities-overview-icon {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    background: #eff6ff;
+    color: #2563eb;
+    border-radius: 14px;
+    font-size: 21px;
+    margin-bottom: 22px;
+}
+
+/* CONTENT */
+
+.facilities-overview-card h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.5;
+    margin: 0 0 12px;
+}
+
+.facilities-overview-card p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #64748b;
+    margin: 0;
+}
+
+/* FOOTER */
+
+.facilities-overview-footer {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.facilities-overview-footer p {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #475569;
+    margin: 0;
+}
+
+.facilities-overview-footer i {
+    color: #2563eb;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+
+    .facilities-overview-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .facilities-overview {
+        padding: 50px 2%;
+    }
+
+    .facilities-overview-header {
+        margin-bottom: 30px;
+    }
+
+    .facilities-overview-description {
+        font-size: 14px;
+    }
+
+    .facilities-overview-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .facilities-overview-card {
+        padding: 23px;
+    }
+
+    .facilities-overview-card h3 {
+        font-size: 17px;
+    }
+
+    .facilities-overview-footer p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+}
+
+</style>

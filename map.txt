@@ -1,0 +1,142 @@
+temi/
+│
+├── index.html
+│
+├── pages/
+│   ├── about/
+│   │   └── index.html
+│   │
+│   ├── classes/
+│   │   └── index.html
+│   │
+│   ├── teachers/
+│   │   └── index.html
+│   │
+│   ├── admission/
+│   │   └── index.html
+│   │
+│   └── contact/
+│       └── index.html
+│
+├── assets/
+│   ├── css/
+│   │   ├── style.css
+│   │   ├── header.css
+│   │   ├── footer.css
+│   │   └── responsive.css
+│   │
+│   ├── js/
+│   │   ├── main.js
+│   │   ├── header.js
+│   │   └── footer.js
+│   │
+│   ├── img/
+│   │   ├── logo.png
+│   │   ├── teachers/
+│   │   └── gallery/
+│   │
+│   └── json/
+│       ├── site.json
+│       ├── teachers.json
+│       └── classes.json
+│
+└── README.md
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+temi/
+│
+├── index.html
+│   │
+│   ├── sections/
+│   │   ├── hero/
+│   │   ├── classes-overview/       <!-- REPEATED -->
+│   │   ├── facilities-overview/    <!-- REPEATED -->
+│   │   ├── teachers-preview/        <!-- REPEATED -->
+│   │   ├── admission-cta/            <!-- REPEATED -->
+│   │   └── contact-details/          <!-- REPEATED -->
+│
+├── pages/
+│   │
+│   ├── about/
+│   │   └── index.html
+│   │       │
+│   │       ├── page-hero/             <!-- REPEATED -->
+│   │       ├── about-intro/
+│   │       ├── about-mission/
+│   │       ├── director-profile/      <!-- REPEATED -->
+│   │       ├── why-temi/
+│   │       └── admission-cta/          <!-- REPEATED -->
+│   │
+│   ├── classes/
+│   │   └── index.html
+│   │       │
+│   │       ├── page-hero/             <!-- REPEATED -->
+│   │       ├── classes-overview/      <!-- REPEATED -->
+│   │       ├── board-cbse/
+│   │       ├── board-bseb/
+│   │       ├── facility-tests/
+│   │       ├── facility-doubt/
+│   │       ├── facility-board-preparation/
+│   │       ├── facilities-overview/   <!-- REPEATED -->
+│   │       └── admission-cta/          <!-- REPEATED -->
+│   │
+│   ├── teachers/
+│   │   └── index.html
+│   │       │
+│   │       ├── page-hero/             <!-- REPEATED -->
+│   │       ├── director-profile/      <!-- REPEATED -->
+│   │       ├── teacher-pushpanjali/
+│   │       ├── teacher-anjani/
+│   │       ├── teaching-approach/
+│   │       └── admission-cta/          <!-- REPEATED -->
+│   │
+│   ├── admission/
+│   │   └── index.html
+│   │       │
+│   │       ├── admission-hero/
+│   │       ├── admission-session/
+│   │       ├── admission-trial/
+│   │       ├── admission-classes/
+│   │       ├── admission-process/
+│   │       └── admission-enquiry/
+│   │
+│   └── contact/
+│       └── index.html
+│               │
+│               ├── page-hero/          <!-- REPEATED -->
+│               ├── contact-details/    <!-- REPEATED -->
+│               ├── contact-location/
+│               ├── contact-map/
+│               └── contact-enquiry/
+│
+└── assets/
+    ├── css/
+    ├── js/
+    ├── img/
+    └── json/
+
+
+
+
+<body data-page="home">
+    <div section-data="header"></div>
+
+    <main class="main">
+
+    </main>
+
+
+    <footer section-data="footer"></footer>
+</body>

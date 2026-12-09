@@ -1,0 +1,322 @@
+<!-- TEACHERS PREVIEW -->
+<section class="teachers-preview" id="teachersPreview">
+
+    <div class="teachers-preview-container">
+
+        <!-- SECTION HEADER -->
+        <div class="teachers-preview-header">
+
+            <span class="teachers-preview-label">
+                <i class="fa-solid fa-users"></i>
+                Our Teaching Team
+            </span>
+
+            <h2 class="teachers-preview-title">
+                Meet Our <span>Teachers</span>
+            </h2>
+
+            <p class="teachers-preview-description">
+                Dedicated educators committed to helping students
+                learn, grow, and achieve their academic goals.
+            </p>
+
+        </div>
+
+        <!-- TEACHERS GRID -->
+        <div class="teachers-preview-grid">
+
+            <!-- DIRECTOR -->
+            <div class="teachers-preview-card">
+
+                <div class="teachers-preview-image">
+                    <img
+                        src="/assets/img/teachers/rajiv-sir.png"
+                        alt="Rajiv Sir - Director of EMIS Coaching Center"
+                        loading="lazy">
+                </div>
+
+                <div class="teachers-preview-info">
+
+                    <span class="teachers-preview-role">
+                        Director
+                    </span>
+
+                    <h3>Rajiv Sir</h3>
+
+                    <p>
+                        Leading EMIS Coaching with a commitment
+                        to quality education and academic development.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- PUSHPANJALI MAM -->
+            <div class="teachers-preview-card">
+
+                <div class="teachers-preview-image">
+                    <img
+                        src="/assets/img/teachers/pushpanjali-mam.png"
+                        alt="Pushpanjali Mam - Teacher at EMIS Coaching"
+                        loading="lazy">
+                </div>
+
+                <div class="teachers-preview-info">
+
+                    <span class="teachers-preview-role">
+                        Teacher
+                    </span>
+
+                    <h3>Pushpanjali Mam</h3>
+
+                    <p>
+                        Supporting students through dedicated teaching
+                        and a positive learning environment.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- ANJANI MAM -->
+            <div class="teachers-preview-card">
+
+                <div class="teachers-preview-image">
+                    <img
+                        src="/assets/img/teachers/anjani-mam.png"
+                        alt="Anjani Mam - Teacher at EMIS Coaching"
+                        loading="lazy">
+                </div>
+
+                <div class="teachers-preview-info">
+
+                    <span class="teachers-preview-role">
+                        Teacher
+                    </span>
+
+                    <h3>Anjani Mam</h3>
+
+                    <p>
+                        Helping students build knowledge,
+                        confidence, and strong academic foundations.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CTA -->
+        <div class="teachers-preview-footer">
+
+            <a href="/pages/teachers/" class="teachers-preview-btn">
+                Meet Our Teaching Team
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+<style>
+
+
+/* =====================================
+   T.E.M.I TEACHERS PREVIEW
+===================================== */
+
+.teachers-preview {
+    padding: 70px 10%;
+    background: #f8fafc;
+}
+
+.teachers-preview-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* HEADER */
+
+.teachers-preview-header {
+    max-width: 750px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.teachers-preview-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.teachers-preview-title {
+    font-size: clamp(30px, 4vw, 46px);
+    font-weight: 800;
+    line-height: 1.2;
+    color: #0f172a;
+    margin: 0 0 18px;
+}
+
+.teachers-preview-title span {
+    color: #2563eb;
+}
+
+.teachers-preview-description {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #64748b;
+    margin: 0;
+}
+
+/* GRID */
+
+.teachers-preview-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* CARD */
+
+.teachers-preview-card {
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    transition: 0.25s ease;
+}
+
+.teachers-preview-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px #0f172a0a;
+    border-color: #bfdbfe;
+}
+
+/* IMAGE */
+
+.teachers-preview-image {
+    width: 100%;
+    height: 260px;
+    background: #eff6ff;
+    overflow: hidden;
+}
+
+.teachers-preview-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* INFO */
+
+.teachers-preview-info {
+    padding: 24px;
+}
+
+.teachers-preview-role {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #2563eb;
+    background: #eff6ff;
+    padding: 6px 12px;
+    border-radius: 50px;
+    margin-bottom: 12px;
+}
+
+.teachers-preview-info h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 12px;
+}
+
+.teachers-preview-info p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #64748b;
+    margin: 0;
+}
+
+/* CTA */
+
+.teachers-preview-footer {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.teachers-preview-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 22px;
+    background: #2563eb;
+    color: #ffffff;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.teachers-preview-btn:hover {
+    background: #1d4ed8;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .teachers-preview-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .teachers-preview {
+        padding: 50px 2%;
+    }
+
+    .teachers-preview-header {
+        margin-bottom: 30px;
+    }
+
+    .teachers-preview-description {
+        font-size: 14px;
+    }
+
+    .teachers-preview-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .teachers-preview-image {
+        height: 280px;
+    }
+
+    .teachers-preview-info {
+        padding: 22px;
+    }
+
+}
+
+</style>
