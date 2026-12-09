@@ -1,6 +1,5 @@
-
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
@@ -9,7 +8,9 @@
     <title>403 - Forbidden | Haproven</title>
     <meta name="robots" content="noindex, follow">
 
-    <link rel="icon" href="/assets/img/favicon.ico">
+    <link rel="icon" type="image/svg+xml" href="/assets/icons/logo.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/logo.png">
+
 
     <style>
         * {
@@ -55,7 +56,7 @@
             font-weight: 900;
             line-height: 1;
             color: var(--danger);
-            text-shadow: 0 0 30px rgba(239,68,68,.25);
+            text-shadow: 0 0 30px rgba(239, 68, 68, .25);
             margin-bottom: 20px;
         }
 
@@ -73,7 +74,7 @@
         .countdown-box {
             padding: 15px;
             margin: 20px 0;
-            background: rgba(255,255,255,.04);
+            background: rgba(255, 255, 255, .04);
             border-radius: 12px;
         }
 
@@ -91,7 +92,7 @@
             margin-bottom: 20px;
             border-radius: 30px;
             font-size: .8rem;
-            background: rgba(239,68,68,.12);
+            background: rgba(239, 68, 68, .12);
             color: #fca5a5;
         }
 
@@ -198,17 +199,11 @@
 
         <div class="btn-row">
 
-            <button
-                id="backBtn"
-                class="btn secondary hidden"
-                type="button">
+            <button id="backBtn" class="btn secondary hidden" type="button">
                 ← Wapas Jayein
             </button>
 
-            <a
-                id="homeBtn"
-                class="btn hidden"
-                href="/">
+            <a id="homeBtn" class="btn hidden" href="/">
                 🏠 Home Par Jayein
             </a>
 
@@ -260,9 +255,9 @@
             function detectSize() {
                 return (
                     window.outerWidth - window.innerWidth >
-                        CONFIG.sizeThreshold ||
+                    CONFIG.sizeThreshold ||
                     window.outerHeight - window.innerHeight >
-                        CONFIG.sizeThreshold
+                    CONFIG.sizeThreshold
                 );
             }
 
@@ -406,4 +401,5 @@
     </script>
 
 </body>
+
 </html>
